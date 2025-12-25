@@ -1,0 +1,11 @@
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.csproj.AssemblyReference.cache
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Minesweeper.MainForm.resources
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0._0.Properties.Resources.resources
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.csproj.GenerateResource.cache
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.csproj.CoreCompileInputs.cache
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\bin\Debug\Spleenbomb0.0.exe.config
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\bin\Debug\Spleenbomb0.0.exe
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\bin\Debug\Spleenbomb0.0.pdb
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.exe
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.pdb
+C:\Users\b0418\Desktop\Учеба\2 курс\Программирование\Игра\Spleenbomb0.0\Spleenbomb0.0\obj\Debug\Spleenbomb0.0.exe.config
